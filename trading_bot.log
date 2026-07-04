@@ -1,0 +1,4 @@
+2026-07-04 18:22:49,194 | INFO     | TradingBot | Sending Order Request -> Symbol: BTCUSDT | Side: BUY | Type: MARKET | Qty: 0.005 | Price: None
+2026-07-04 18:22:50,320 | INFO     | TradingBot | Order SUCCESS -> OrderID: 18978016424 | Status: NEW | ExecutedQty: 0.0000 | AvgPrice: 0.00
+2026-07-04 18:24:46,105 | INFO     | TradingBot | Sending Order Request -> Symbol: BTCUSDT | Side: SELL | Type: LIMIT | Qty: 0.005 | Price: 100000.0
+2026-07-04 18:24:47,005 | INFO     | TradingBot | Order SUCCESS -> OrderID: 18978441474 | Status: NEW | ExecutedQty: 0.0000 | AvgPrice: 100000.00
